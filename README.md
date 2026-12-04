@@ -1,6 +1,7 @@
 # 文档工作台
 
 把「试卷排版」「图片切割」「PDF 签章」三个网页工具聚合到一个统一入口，运行在 NAS 上，局域网或外网用浏览器访问。
+<img width="1718" height="450" alt="QQ_1796372160900" src="https://github.com/user-attachments/assets/fa75f501-c1dd-4449-9937-569674a93c5d" />
 
 ## 目录结构
 
